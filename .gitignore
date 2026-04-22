@@ -1,0 +1,14 @@
+# Backend
+reba-backend/venv/
+reba-backend/__pycache__/
+reba-backend/*.pt
+reba-backend/static/analiz_*.mp4
+
+# Frontend
+reba-frontend/node_modules/
+reba-frontend/.expo/
+reba-frontend/dist/
+
+# Sistem
+.DS_Store
+Thumbs.db
