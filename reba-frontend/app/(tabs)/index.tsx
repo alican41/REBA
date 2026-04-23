@@ -17,9 +17,9 @@ export default function LiveCameraScreen() {
   const isAnalyzingRef = useRef(false);
   const [cameraLayout, setCameraLayout] = useState({ width: 0, height: 0 });
   
-  const BACKEND_URL = "http://10.22.1.132:8000/analyze-frame/"; // Kendi IP adresini yazmayı unutma!
+  const BACKEND_URL = "http://10.22.1.132:8000/analyze-frame/"; 
 
-  // Analizi Başlatma/Durdurma Fonksiyonu
+  
   const toggleAnalysis = () => {
     const nextState = !isAnalyzingRef.current;
     isAnalyzingRef.current = nextState;
